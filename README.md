@@ -35,12 +35,6 @@ The first era pays 360 × 52 = 18,720 PLNM a day, 14,976,000 over 288,000 blocks
 - Release: https://github.com/pleniumkawpow/plenum/releases/tag/v0.1.0`
 - Signature: none, unsigned build
 
-Check it before running:
-
-```
-certutil -hashfile plenum-win-x64.zip SHA256
-```
-
 The wallet holds and prints keys. It has no chain to synchronise against yet.
 
 ## Documents
