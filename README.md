@@ -11,11 +11,6 @@ A KawPoW GPU proof-of-work chain. 240-second blocks, 52 PLNM to the finder, halv
 | Specification | fixed and public |
 | Documents | written, published, MIT |
 | Windows wallet | v0.1.0 published, unsigned |
-| Node | not running |
-| Network | no genesis in public |
-| Pool | none |
-| Explorer | published, nothing to index |
-| Listing | none, none promised |
 
 ## Parameters
 
