@@ -17,8 +17,6 @@ A KawPoW GPU proof-of-work chain. 240-second blocks, 52 PLNM to the finder, halv
 | Explorer | published, nothing to index |
 | Listing | none, none promised |
 
-The site is <https://plenum-core.github.io/plenum/>.
-
 ## Parameters
 
 | Parameter | Value |
@@ -38,11 +36,8 @@ The first era pays 360 × 52 = 18,720 PLNM a day, 14,976,000 over 288,000 blocks
 ## Windows build
 
 - Archive: `plenum-win-x64.zip`
-- Size: 213,178,812 bytes
-- Inside: `plenum-win-x64.exe`, 213,178,642 bytes
-- Release: https://github.com/plenum-core/plenum-wallet/releases/tag/v0.1.0
-- Download: https://github.com/plenum-core/plenum-wallet/releases/download/v0.1.0/plenum-win-x64.zip
-- SHA-256: `9fa75ce4dedfb5c6072dd3651633b6bd38eca6c340c3ff78682777fe4ab2f18e`
+- Inside: `plenum-win-x64.exe`,
+- Release: https://github.com/pleniumkawpow/plenum/releases/tag/v0.1.0`
 - Signature: none, unsigned build
 
 Check it before running:
